@@ -43,5 +43,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-01T08:19:37.669273+00:00
+Data Timestamp: 2026-12-01T09:10:50.526910+00:00
 Missing Fields: price_to_fcf
