@@ -8,7 +8,7 @@
     "share_price": 152.5500030517578,
     "revenue": 361808003072.0,
     "revenue_growth": 1.032,
-    "eps": 9.38,
+    "eps": 9.18,
     "eps_growth": 1.077,
     "free_cash_flow": 99241377792.0,
     "free_cash_flow_growth": null,
@@ -16,13 +16,13 @@
     "debt": 38148001792.0,
     "gross_margin": 0.74921,
     "operating_margin": 0.66082,
-    "pe_ratio": 16.263327,
+    "pe_ratio": 16.617647,
     "price_to_sales": 10.181159,
     "price_to_fcf": 37.117833564710374,
     "one_month_return": -0.2545445489310608,
     "three_month_return": -0.30826750901862643,
     "six_month_return": -0.3185118054549637,
-    "one_year_return": -0.13607076231655524,
+    "one_year_return": -0.1360706876606389,
     "insider_activity": 0.040359996,
     "institutional_activity": 0.71597,
     "industry_growth": null,
@@ -30,7 +30,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:15.214116+00:00",
+    "data_timestamp": "2026-12-01T06:27:31.574048+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -76,7 +76,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:15.622558+00:00",
+    "data_timestamp": "2026-12-01T06:27:31.788244+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -122,7 +122,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:16.029989+00:00",
+    "data_timestamp": "2026-12-01T06:27:31.983910+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -168,7 +168,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:16.460558+00:00",
+    "data_timestamp": "2026-12-01T06:27:32.208678+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -192,7 +192,7 @@
     "share_price": 331.6300048828125,
     "revenue": 34446000128.0,
     "revenue_growth": 0.531,
-    "eps": 13.06,
+    "eps": 12.25,
     "eps_growth": 0.431,
     "free_cash_flow": 2520250112.0,
     "free_cash_flow_growth": null,
@@ -200,13 +200,13 @@
     "debt": 6531999744.0,
     "gross_margin": 0.49988,
     "operating_margin": 0.32944,
-    "pe_ratio": 25.392801,
+    "pe_ratio": 27.071836,
     "price_to_sales": 7.6403856,
     "price_to_fcf": 104.42643335869039,
     "one_month_return": -0.14858195478436154,
     "three_month_return": -0.2754430662317532,
     "six_month_return": -0.27431999378151817,
-    "one_year_return": 0.3213611141121575,
+    "one_year_return": 0.3213610337763304,
     "insider_activity": 0.00373,
     "institutional_activity": 0.85059,
     "industry_growth": null,
@@ -214,7 +214,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:16.949294+00:00",
+    "data_timestamp": "2026-12-01T06:27:32.442067+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -238,7 +238,7 @@
     "share_price": 690.4600219726562,
     "revenue": 133188001792.0,
     "revenue_growth": 3.793,
-    "eps": 85.36,
+    "eps": 74.33,
     "eps_growth": 10.595,
     "free_cash_flow": 29140250624.0,
     "free_cash_flow_growth": null,
@@ -246,13 +246,13 @@
     "debt": 5178999808.0,
     "gross_margin": 0.80716,
     "operating_margin": 0.74586,
-    "pe_ratio": 8.0888,
+    "pe_ratio": 9.289116,
     "price_to_sales": 5.8836136,
     "price_to_fcf": 26.891557716205867,
     "one_month_return": -0.21958990257719935,
     "three_month_return": -0.2797046995420671,
     "six_month_return": -0.33300348565837723,
-    "one_year_return": 1.9230557846449545,
+    "one_year_return": 1.923055595821599,
     "insider_activity": 0.0023700001,
     "institutional_activity": 0.70482004,
     "industry_growth": null,
@@ -260,7 +260,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:17.421035+00:00",
+    "data_timestamp": "2026-12-01T06:27:32.692038+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -306,7 +306,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:17.825023+00:00",
+    "data_timestamp": "2026-12-01T06:27:32.904394+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -330,7 +330,7 @@
     "share_price": 120.43000030517578,
     "revenue": 1591044992.0,
     "revenue_growth": 1.147,
-    "eps": 3.18,
+    "eps": 2.82,
     "eps_growth": 0.971,
     "free_cash_flow": 248290880.0,
     "free_cash_flow_growth": null,
@@ -338,7 +338,7 @@
     "debt": 26205000.0,
     "gross_margin": 0.67067003,
     "operating_margin": 0.31738,
-    "pe_ratio": 37.871067,
+    "pe_ratio": 42.705673,
     "price_to_sales": 14.22653,
     "price_to_fcf": 91.1634328252411,
     "one_month_return": -0.20239753676525207,
@@ -352,7 +352,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:18.227233+00:00",
+    "data_timestamp": "2026-12-01T06:27:33.117060+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -388,9 +388,9 @@
     "price_to_sales": 7.386684,
     "price_to_fcf": 61.46760008242912,
     "one_month_return": -0.13711294837708998,
-    "three_month_return": -0.32298181067509457,
+    "three_month_return": -0.32298186979530197,
     "six_month_return": -0.35897027573200657,
-    "one_year_return": 0.3031488820110313,
+    "one_year_return": 0.30314899153102903,
     "insider_activity": 0.00202,
     "institutional_activity": 0.99568003,
     "industry_growth": null,
@@ -398,7 +398,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:18.677312+00:00",
+    "data_timestamp": "2026-12-01T06:27:33.335914+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -422,7 +422,7 @@
     "share_price": 235.24000549316406,
     "revenue": 5745319936.0,
     "revenue_growth": 0.283,
-    "eps": 0.13,
+    "eps": 0.12,
     "eps_growth": null,
     "free_cash_flow": 2082280704.0,
     "free_cash_flow_growth": null,
@@ -430,7 +430,7 @@
     "debt": 823556992.0,
     "gross_margin": 0.75394,
     "operating_margin": -0.012560001,
-    "pe_ratio": 1809.5386,
+    "pe_ratio": 1960.3334,
     "price_to_sales": 42.197395,
     "price_to_fcf": 116.4288452206682,
     "one_month_return": -0.06065562283621062,
@@ -444,7 +444,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:19.135984+00:00",
+    "data_timestamp": "2026-12-01T06:27:33.552327+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -468,7 +468,7 @@
     "share_price": 403.9599914550781,
     "revenue": 12451000320.0,
     "revenue_growth": 0.392,
-    "eps": 0.65,
+    "eps": 0.57,
     "eps_growth": 0.213,
     "free_cash_flow": 4480000000.0,
     "free_cash_flow_growth": null,
@@ -476,7 +476,7 @@
     "debt": 2712000000.0,
     "gross_margin": 0.68958,
     "operating_margin": 0.04947,
-    "pe_ratio": 621.4769,
+    "pe_ratio": 708.7017,
     "price_to_sales": 26.636507,
     "price_to_fcf": 74.02927542857142,
     "one_month_return": 0.1041080078886778,
@@ -490,7 +490,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:19.604412+00:00",
+    "data_timestamp": "2026-12-01T06:27:33.758335+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -527,7 +527,7 @@
     "price_to_fcf": 1208.3803956650768,
     "one_month_return": -0.06470231482013089,
     "three_month_return": -0.037747358028501266,
-    "six_month_return": 0.06197363453885396,
+    "six_month_return": 0.06197370518203904,
     "one_year_return": -0.0015690766138289902,
     "insider_activity": 0.00116,
     "institutional_activity": 0.76928,
@@ -536,7 +536,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:20.163554+00:00",
+    "data_timestamp": "2026-12-01T06:27:34.338481+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -574,7 +574,7 @@
     "one_month_return": 0.05474559578581739,
     "three_month_return": -0.12966046528118602,
     "six_month_return": -0.21479892248603683,
-    "one_year_return": -0.07574611704166989,
+    "one_year_return": -0.07574602871839431,
     "insider_activity": 0.0165,
     "institutional_activity": 0.80829,
     "industry_growth": null,
@@ -582,7 +582,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:20.593552+00:00",
+    "data_timestamp": "2026-12-01T06:27:34.537927+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -628,7 +628,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:20.991290+00:00",
+    "data_timestamp": "2026-12-01T06:27:34.738712+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -666,7 +666,7 @@
     "one_month_return": 0.030049237812321383,
     "three_month_return": 0.10768057116120855,
     "six_month_return": 0.05676809209102851,
-    "one_year_return": -0.019031249630793612,
+    "one_year_return": -0.01903115691271673,
     "insider_activity": 0.0016699999,
     "institutional_activity": 0.78707004,
     "industry_growth": null,
@@ -674,7 +674,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:21.464330+00:00",
+    "data_timestamp": "2026-12-01T06:27:34.961856+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -698,7 +698,7 @@
     "share_price": 110.44000244140625,
     "revenue": 71776002048.0,
     "revenue_growth": 0.296,
-    "eps": 6.78,
+    "eps": 6.38,
     "eps_growth": 0.545,
     "free_cash_flow": -45853626368.0,
     "free_cash_flow_growth": null,
@@ -706,7 +706,7 @@
     "debt": 169142992896.0,
     "gross_margin": 0.63957,
     "operating_margin": 0.34272,
-    "pe_ratio": 16.289085,
+    "pe_ratio": 17.310345,
     "price_to_sales": 4.797142,
     "price_to_fcf": null,
     "one_month_return": -0.15481744861879754,
@@ -720,7 +720,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:21.944540+00:00",
+    "data_timestamp": "2026-12-01T06:27:35.189024+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -744,7 +744,7 @@
     "share_price": 365.3699951171875,
     "revenue": 4944817553408.0,
     "revenue_growth": 0.509,
-    "eps": 16.47,
+    "eps": 15.43,
     "eps_growth": 0.687,
     "free_cash_flow": 1042594725888.0,
     "free_cash_flow_growth": null,
@@ -752,13 +752,13 @@
     "debt": 1069741834240.0,
     "gross_margin": 0.65846,
     "operating_margin": 0.57961,
-    "pe_ratio": 22.183971,
+    "pe_ratio": 23.679195,
     "price_to_sales": 0.38322577,
     "price_to_fcf": 1.8175629699737874,
     "one_month_return": -0.10036197590814833,
     "three_month_return": -0.11790866346310125,
     "six_month_return": -0.15706425351345144,
-    "one_year_return": 0.2666356402520016,
+    "one_year_return": 0.26663550624714216,
     "insider_activity": 0.00022,
     "institutional_activity": 0.15421,
     "industry_growth": null,
@@ -766,7 +766,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:22.389338+00:00",
+    "data_timestamp": "2026-12-01T06:27:35.420180+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -804,7 +804,7 @@
     "one_month_return": -0.1595057255489286,
     "three_month_return": -0.2229607790300091,
     "six_month_return": -0.18973657830381474,
-    "one_year_return": 0.24924246462015476,
+    "one_year_return": 0.24924260936556242,
     "insider_activity": 8.9999994e-05,
     "institutional_activity": 0.19947,
     "industry_growth": null,
@@ -812,7 +812,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:22.861998+00:00",
+    "data_timestamp": "2026-12-01T06:27:35.650275+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -858,7 +858,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:23.275223+00:00",
+    "data_timestamp": "2026-12-01T06:27:35.862475+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -895,7 +895,7 @@
     "price_to_fcf": 54.15297447654241,
     "one_month_return": -0.2620672241356137,
     "three_month_return": -0.3151202164357326,
-    "six_month_return": -0.33920871447617884,
+    "six_month_return": -0.33920876044785964,
     "one_year_return": 0.623874487085992,
     "insider_activity": 0.00533,
     "institutional_activity": 0.8087,
@@ -904,7 +904,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:23.726013+00:00",
+    "data_timestamp": "2026-12-01T06:27:36.092468+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -950,7 +950,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:24.129780+00:00",
+    "data_timestamp": "2026-12-01T06:27:36.292134+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -996,7 +996,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:24.636697+00:00",
+    "data_timestamp": "2026-12-01T06:27:36.503801+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1033,7 +1033,7 @@
     "price_to_fcf": 24.404167936692275,
     "one_month_return": -0.19208253652272522,
     "three_month_return": -0.27378303743157184,
-    "six_month_return": -0.41888765354663926,
+    "six_month_return": -0.4188875986540793,
     "one_year_return": 0.045850291019523315,
     "insider_activity": 0.0024899999,
     "institutional_activity": 0.8386,
@@ -1042,7 +1042,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:25.188807+00:00",
+    "data_timestamp": "2026-12-01T06:27:36.715780+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1088,7 +1088,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:25.594329+00:00",
+    "data_timestamp": "2026-12-01T06:27:36.917573+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1112,7 +1112,7 @@
     "share_price": 291.2099914550781,
     "revenue": 5434647040.0,
     "revenue_growth": 0.351,
-    "eps": -3.46,
+    "eps": -3.18,
     "eps_growth": null,
     "free_cash_flow": 1739526656.0,
     "free_cash_flow_growth": null,
@@ -1134,7 +1134,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:25.999135+00:00",
+    "data_timestamp": "2026-12-01T06:27:37.134053+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1180,7 +1180,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:26.462725+00:00",
+    "data_timestamp": "2026-12-01T06:27:37.332777+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1226,7 +1226,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:26.878530+00:00",
+    "data_timestamp": "2026-12-01T06:27:37.536230+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1272,7 +1272,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:27.299202+00:00",
+    "data_timestamp": "2026-12-01T06:27:37.750315+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1296,7 +1296,7 @@
     "share_price": 327.8900146484375,
     "revenue": 2782769920.0,
     "revenue_growth": 0.305,
-    "eps": 0.75,
+    "eps": 0.72,
     "eps_growth": null,
     "free_cash_flow": 561356224.0,
     "free_cash_flow_growth": null,
@@ -1304,7 +1304,7 @@
     "debt": 55013000.0,
     "gross_margin": 0.72688,
     "operating_margin": -0.00468,
-    "pe_ratio": 437.18668,
+    "pe_ratio": 455.40277,
     "price_to_sales": 9.491845,
     "price_to_fcf": 47.05322595300912,
     "one_month_return": -0.07102781452166751,
@@ -1318,7 +1318,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:27.705118+00:00",
+    "data_timestamp": "2026-12-01T06:27:37.952284+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1342,7 +1342,7 @@
     "share_price": 12.09000015258789,
     "revenue": 1720857984.0,
     "revenue_growth": 0.134,
-    "eps": 0.65,
+    "eps": 0.67,
     "eps_growth": 22.808,
     "free_cash_flow": 474257632.0,
     "free_cash_flow_growth": null,
@@ -1350,7 +1350,7 @@
     "debt": 79760000.0,
     "gross_margin": 0.82583,
     "operating_margin": 0.09368,
-    "pe_ratio": 18.6,
+    "pe_ratio": 18.044775,
     "price_to_sales": 3.6614115,
     "price_to_fcf": 13.285541138112881,
     "one_month_return": -0.11944642711774744,
@@ -1364,7 +1364,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-01T05:05:28.116055+00:00",
+    "data_timestamp": "2026-12-01T06:27:38.156512+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],

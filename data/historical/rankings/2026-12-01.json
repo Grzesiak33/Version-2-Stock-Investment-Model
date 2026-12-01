@@ -14,7 +14,7 @@
   {
     "ticker": "TSM",
     "rank": 2,
-    "score": 53.15,
+    "score": 53.06,
     "classification": "RESEARCH",
     "price": 365.3699951171875,
     "experiment_start_price": 425.20928955078125,
@@ -50,7 +50,7 @@
   {
     "ticker": "AMAT",
     "rank": 5,
-    "score": 49.11,
+    "score": 49.01,
     "classification": "REJECT",
     "price": 331.6300048828125,
     "experiment_start_price": 505.87603759765625,
@@ -62,7 +62,7 @@
   {
     "ticker": "NVDA",
     "rank": 6,
-    "score": 48.45,
+    "score": 48.43,
     "classification": "REJECT",
     "price": 152.5500030517578,
     "experiment_start_price": 224.90834045410156,
@@ -98,7 +98,7 @@
   {
     "ticker": "CRDO",
     "rank": 9,
-    "score": 46.83,
+    "score": 46.52,
     "classification": "REJECT",
     "price": 120.43000030517578,
     "experiment_start_price": 259.8999938964844,
@@ -194,7 +194,7 @@
   {
     "ticker": "PATH",
     "rank": 17,
-    "score": 40.84,
+    "score": 40.87,
     "classification": "REJECT",
     "price": 12.09000015258789,
     "experiment_start_price": 16.010000228881836,
@@ -302,7 +302,7 @@
   {
     "ticker": "ORCL",
     "rank": 26,
-    "score": 36.16,
+    "score": 36.07,
     "classification": "REJECT",
     "price": 110.44000244140625,
     "experiment_start_price": 149.96536254882812,
