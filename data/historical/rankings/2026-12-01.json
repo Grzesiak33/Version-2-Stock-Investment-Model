@@ -24,25 +24,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "ANET",
-    "rank": 3,
-    "score": 50.26,
-    "classification": "RESEARCH",
-    "price": 182.1300048828125,
-    "experiment_start_price": 198.82000732421875,
-    "return_since_experiment_start": -0.0839452863221638,
-    "confidence": 100.0,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "TER",
-    "rank": 4,
+    "rank": 3,
     "score": 50.12,
     "classification": "RESEARCH",
     "price": 236.60000610351562,
     "experiment_start_price": 418.3634338378906,
     "return_since_experiment_start": -0.43446298847620013,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "ANET",
+    "rank": 4,
+    "score": 50.07,
+    "classification": "RESEARCH",
+    "price": 182.1300048828125,
+    "experiment_start_price": 198.82000732421875,
+    "return_since_experiment_start": -0.0839452863221638,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -74,7 +74,7 @@
   {
     "ticker": "ASML",
     "rank": 7,
-    "score": 47.62,
+    "score": 47.66,
     "classification": "REJECT",
     "price": 1316.1300048828125,
     "experiment_start_price": 1841.650390625,
@@ -122,7 +122,7 @@
   {
     "ticker": "META",
     "rank": 11,
-    "score": 46.08,
+    "score": 46.12,
     "classification": "REJECT",
     "price": 633.469970703125,
     "experiment_start_price": 589.3848266601562,
@@ -230,7 +230,7 @@
   {
     "ticker": "DELL",
     "rank": 20,
-    "score": 38.98,
+    "score": 38.47,
     "classification": "REJECT",
     "price": 328.3999938964844,
     "experiment_start_price": 490.1310729980469,
@@ -254,7 +254,7 @@
   {
     "ticker": "MDB",
     "rank": 22,
-    "score": 38.25,
+    "score": 38.26,
     "classification": "REJECT",
     "price": 327.8900146484375,
     "experiment_start_price": 460.3299865722656,
@@ -338,7 +338,7 @@
   {
     "ticker": "GOOGL",
     "rank": 29,
-    "score": 31.12,
+    "score": 31.11,
     "classification": "REJECT",
     "price": 295.1600036621094,
     "experiment_start_price": 345.67779541015625,
