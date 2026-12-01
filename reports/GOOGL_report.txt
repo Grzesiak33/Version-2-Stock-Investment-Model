@@ -1,5 +1,5 @@
 GOOGL
-Score: 30.18/100
+Score: 31.11/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 94.1/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 11.14/15
 Earnings/FCF: 5.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 3.19/10
-Valuation: 7.27/10
+Valuation: 6.89/10
 Moat: 0.0/10
-Momentum: 0.05/10
+Momentum: 1.36/10
 Insider/Institutional: 3.53/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-11-28T04:15:39.016972+00:00
+Data Timestamp: 2026-12-01T03:42:07.801472+00:00
 Missing Fields: price_to_fcf
