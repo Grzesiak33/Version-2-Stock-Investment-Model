@@ -1,5 +1,5 @@
 ACMR
-Score: 36.55/100
+Score: 36.35/100
 Classification: REJECT
 Risk Level: MEDIUM
 Data Confidence: 94.1/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 2.41/15
 Industry Growth: 0.0/15
 Balance Sheet: 3.95/10
-Valuation: 8.18/10
+Valuation: 8.29/10
 Moat: 0.0/10
-Momentum: 3.44/10
+Momentum: 3.13/10
 Insider/Institutional: 3.57/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -43,5 +43,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-02T14:54:13.796592+00:00
+Data Timestamp: 2026-12-02T15:52:56.752932+00:00
 Missing Fields: price_to_fcf
