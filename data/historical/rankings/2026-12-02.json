@@ -26,7 +26,7 @@
   {
     "ticker": "ANET",
     "rank": 3,
-    "score": 50.99,
+    "score": 51.03,
     "classification": "RESEARCH",
     "price": 195.7100067138672,
     "experiment_start_price": 198.82000732421875,
@@ -98,7 +98,7 @@
   {
     "ticker": "ASML",
     "rank": 9,
-    "score": 47.47,
+    "score": 47.43,
     "classification": "REJECT",
     "price": 1332.5,
     "experiment_start_price": 1841.650390625,
@@ -122,7 +122,7 @@
   {
     "ticker": "META",
     "rank": 11,
-    "score": 46.48,
+    "score": 46.43,
     "classification": "REJECT",
     "price": 647.969970703125,
     "experiment_start_price": 589.3848266601562,
@@ -228,8 +228,20 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "CRWD",
+    "ticker": "DELL",
     "rank": 20,
+    "score": 38.9,
+    "classification": "REJECT",
+    "price": 353.010009765625,
+    "experiment_start_price": 490.1310729980469,
+    "return_since_experiment_start": -0.2797640688105655,
+    "confidence": 94.1,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "CRWD",
+    "rank": 21,
     "score": 38.72,
     "classification": "REJECT",
     "price": 232.97000122070312,
@@ -241,7 +253,7 @@
   },
   {
     "ticker": "SNOW",
-    "rank": 21,
+    "rank": 22,
     "score": 38.45,
     "classification": "REJECT",
     "price": 299.7200012207031,
@@ -253,24 +265,12 @@
   },
   {
     "ticker": "MDB",
-    "rank": 22,
-    "score": 38.37,
+    "rank": 23,
+    "score": 38.36,
     "classification": "REJECT",
     "price": 336.0,
     "experiment_start_price": 460.3299865722656,
     "return_since_experiment_start": -0.27008882801239686,
-    "confidence": 94.1,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
-    "ticker": "DELL",
-    "rank": 23,
-    "score": 38.35,
-    "classification": "REJECT",
-    "price": 353.010009765625,
-    "experiment_start_price": 490.1310729980469,
-    "return_since_experiment_start": -0.2797640688105655,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -338,7 +338,7 @@
   {
     "ticker": "GOOGL",
     "rank": 29,
-    "score": 31.36,
+    "score": 31.37,
     "classification": "REJECT",
     "price": 299.9800109863281,
     "experiment_start_price": 345.67779541015625,
