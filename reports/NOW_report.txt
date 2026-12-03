@@ -1,5 +1,5 @@
 NOW
-Score: 32.65/100
+Score: 32.64/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 9.56/15
 Earnings/FCF: 7.13/15
 Industry Growth: 0.0/15
 Balance Sheet: 6.77/10
-Valuation: 5.62/10
+Valuation: 5.61/10
 Moat: 0.0/10
 Momentum: 0.0/10
 Insider/Institutional: 3.57/5
@@ -38,5 +38,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-03T17:53:01.646863+00:00
+Data Timestamp: 2026-12-03T19:19:46.376880+00:00
 Missing Fields: None

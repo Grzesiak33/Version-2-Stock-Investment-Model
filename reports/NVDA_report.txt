@@ -1,5 +1,5 @@
 NVDA
-Score: 48.41/100
+Score: 48.48/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 8.6/10
-Valuation: 6.36/10
+Valuation: 6.43/10
 Moat: 0.0/10
 Momentum: 0.0/10
 Insider/Institutional: 3.45/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-03T17:52:55.792605+00:00
+Data Timestamp: 2026-12-03T19:19:37.124593+00:00
 Missing Fields: None
