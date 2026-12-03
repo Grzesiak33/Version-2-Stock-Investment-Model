@@ -1,5 +1,5 @@
 CRWD
-Score: 41.31/100
+Score: 41.21/100
 Classification: REJECT
 Risk Level: MEDIUM
 Data Confidence: 94.1/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 9.33/10
 Valuation: 0.29/10
 Moat: 0.0/10
-Momentum: 8.21/10
+Momentum: 8.11/10
 Insider/Institutional: 3.49/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -42,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-03T19:19:40.110630+00:00
+Data Timestamp: 2026-12-03T20:22:51.792588+00:00
 Missing Fields: eps_growth
