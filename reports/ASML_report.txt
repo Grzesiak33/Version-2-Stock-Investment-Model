@@ -1,5 +1,5 @@
 ASML
-Score: 47.47/100
+Score: 47.23/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 9.33/10
-Valuation: 3.72/10
+Valuation: 3.44/10
 Moat: 0.0/10
-Momentum: 1.67/10
+Momentum: 1.71/10
 Insider/Institutional: 2.75/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -42,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-02T17:51:57.382219+00:00
+Data Timestamp: 2026-12-03T15:44:59.344917+00:00
 Missing Fields: None
