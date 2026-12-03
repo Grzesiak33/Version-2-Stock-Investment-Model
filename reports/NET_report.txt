@@ -1,5 +1,5 @@
 NET
-Score: 43.82/100
+Score: 44.05/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 88.2/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 7.5/15
 Industry Growth: 0.0/15
 Balance Sheet: 7.61/10
-Valuation: 0.53/10
+Valuation: 0.52/10
 Moat: 0.0/10
-Momentum: 9.55/10
+Momentum: 9.79/10
 Insider/Institutional: 3.63/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-03T15:45:01.252487+00:00
+Data Timestamp: 2026-12-03T16:53:13.742178+00:00
 Missing Fields: eps_growth, pe_ratio
