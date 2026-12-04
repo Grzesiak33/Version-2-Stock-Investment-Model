@@ -134,7 +134,7 @@
   {
     "ticker": "META",
     "rank": 12,
-    "score": 45.45,
+    "score": 45.4,
     "classification": "REJECT",
     "price": 625.7000122070312,
     "experiment_start_price": 589.3848266601562,
@@ -170,7 +170,7 @@
   {
     "ticker": "AVGO",
     "rank": 15,
-    "score": 43.95,
+    "score": 43.83,
     "classification": "REJECT",
     "price": 317.17999267578125,
     "experiment_start_price": 392.2756652832031,
@@ -204,8 +204,20 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "SNOW",
+    "ticker": "DELL",
     "rank": 18,
+    "score": 39.6,
+    "classification": "REJECT",
+    "price": 355.1700134277344,
+    "experiment_start_price": 490.1310729980469,
+    "return_since_experiment_start": -0.2753570769238911,
+    "confidence": 94.1,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "SNOW",
+    "rank": 19,
     "score": 39.3,
     "classification": "REJECT",
     "price": 293.19000244140625,
@@ -216,37 +228,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "MSFT",
-    "rank": 19,
-    "score": 39.1,
+    "ticker": "MRVL",
+    "rank": 20,
+    "score": 39.18,
     "classification": "REJECT",
-    "price": 450.0,
-    "experiment_start_price": 493.51580810546875,
-    "return_since_experiment_start": -0.0881751048107643,
+    "price": 151.91000366210938,
+    "experiment_start_price": 221.97149658203125,
+    "return_since_experiment_start": -0.31563283574127776,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
   },
   {
-    "ticker": "DELL",
-    "rank": 20,
-    "score": 39.05,
-    "classification": "REJECT",
-    "price": 355.1700134277344,
-    "experiment_start_price": 490.1310729980469,
-    "return_since_experiment_start": -0.2753570769238911,
-    "confidence": 94.1,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
-    "ticker": "MRVL",
+    "ticker": "MSFT",
     "rank": 21,
-    "score": 39.0,
+    "score": 39.1,
     "classification": "REJECT",
-    "price": 151.91000366210938,
-    "experiment_start_price": 221.97149658203125,
-    "return_since_experiment_start": -0.31563283574127776,
+    "price": 450.0,
+    "experiment_start_price": 493.51580810546875,
+    "return_since_experiment_start": -0.0881751048107643,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -338,7 +338,7 @@
   {
     "ticker": "GOOGL",
     "rank": 29,
-    "score": 30.79,
+    "score": 30.8,
     "classification": "REJECT",
     "price": 285.3900146484375,
     "experiment_start_price": 345.67779541015625,
