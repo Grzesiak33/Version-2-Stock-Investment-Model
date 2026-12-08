@@ -50,11 +50,11 @@
   {
     "ticker": "NVDA",
     "rank": 5,
-    "score": 49.14,
+    "score": 49.08,
     "classification": "REJECT",
     "price": 130.8699951171875,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.41718849975727224,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.4171885393610102,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
