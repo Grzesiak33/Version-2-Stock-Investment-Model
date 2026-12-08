@@ -1,5 +1,5 @@
 META
-Score: 46.09/100
+Score: 46.14/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 11.66/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 7.09/10
-Valuation: 5.19/10
+Valuation: 5.24/10
 Moat: 0.0/10
 Momentum: 3.66/10
 Insider/Institutional: 3.49/5
@@ -39,5 +39,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-08T05:58:33.026835+00:00
+Data Timestamp: 2026-12-08T06:36:40.624752+00:00
 Missing Fields: None
