@@ -21,8 +21,8 @@
     "price_to_fcf": 31.842742198433506,
     "one_month_return": -0.29768989350826114,
     "three_month_return": -0.4303445119814877,
-    "six_month_return": -0.37104184886957325,
-    "one_year_return": -0.2797221713438516,
+    "six_month_return": -0.37104180274593945,
+    "one_year_return": -0.27972211085433507,
     "insider_activity": 0.040359996,
     "institutional_activity": 0.71608,
     "industry_growth": null,
@@ -30,7 +30,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:32.984288+00:00",
+    "data_timestamp": "2026-12-08T07:53:05.515809+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -76,7 +76,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:33.558572+00:00",
+    "data_timestamp": "2026-12-08T07:53:05.837354+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -122,7 +122,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:34.076461+00:00",
+    "data_timestamp": "2026-12-08T07:53:06.156169+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -168,7 +168,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:34.590045+00:00",
+    "data_timestamp": "2026-12-08T07:53:06.471357+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -214,7 +214,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:35.166042+00:00",
+    "data_timestamp": "2026-12-08T07:53:06.782802+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -251,8 +251,8 @@
     "price_to_fcf": 26.41094727408203,
     "one_month_return": -0.01721739838088765,
     "three_month_return": -0.332841455600999,
-    "six_month_return": -0.28542581806754574,
-    "one_year_return": 1.8618585513447097,
+    "six_month_return": -0.2854257721087987,
+    "one_year_return": 1.8618587356381497,
     "insider_activity": 0.0023700001,
     "institutional_activity": 0.70499,
     "industry_growth": null,
@@ -260,7 +260,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:35.809659+00:00",
+    "data_timestamp": "2026-12-08T07:53:07.126963+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -306,7 +306,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:36.380706+00:00",
+    "data_timestamp": "2026-12-08T07:53:07.405930+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -330,7 +330,7 @@
     "share_price": 94.98999786376953,
     "revenue": 1863207040.0,
     "revenue_growth": 1.015,
-    "eps": 2.95,
+    "eps": 3.18,
     "eps_growth": 0.818,
     "free_cash_flow": 341525632.0,
     "free_cash_flow_growth": null,
@@ -338,7 +338,7 @@
     "debt": 24994000.0,
     "gross_margin": 0.66071,
     "operating_margin": 0.30606002,
-    "pe_ratio": 32.199997,
+    "pe_ratio": 29.871067,
     "price_to_sales": 9.640284,
     "price_to_fcf": 52.59296243978549,
     "one_month_return": -0.21176669006786564,
@@ -352,7 +352,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:36.884544+00:00",
+    "data_timestamp": "2026-12-08T07:53:07.680602+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -398,7 +398,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:37.439034+00:00",
+    "data_timestamp": "2026-12-08T07:53:07.977872+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -444,7 +444,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:37.935639+00:00",
+    "data_timestamp": "2026-12-08T07:53:08.254236+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -490,7 +490,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:38.424391+00:00",
+    "data_timestamp": "2026-12-08T07:53:08.604787+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -536,7 +536,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:38.957441+00:00",
+    "data_timestamp": "2026-12-08T07:53:08.974983+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -582,7 +582,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:39.564136+00:00",
+    "data_timestamp": "2026-12-08T07:53:09.320687+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -592,7 +592,7 @@
       "beta": 1.197,
       "shares_outstanding": 5888000000.0,
       "recommendation_key": "strong_buy",
-      "experiment_start_price": 345.41131591796875,
+      "experiment_start_price": 345.4113464355469,
       "experiment_start_price_date": "2026-08-14",
       "experiment_baseline_note": "Historical adjusted close only; inception fundamentals were not archived."
     }
@@ -628,7 +628,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:40.072915+00:00",
+    "data_timestamp": "2026-12-08T07:53:09.606306+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -666,7 +666,7 @@
     "one_month_return": 0.06629509063892902,
     "three_month_return": 0.055682714133069355,
     "six_month_return": 0.11330371954191687,
-    "one_year_return": -0.03060963727401589,
+    "one_year_return": -0.030609725432349855,
     "insider_activity": 0.0016699999,
     "institutional_activity": 0.78739,
     "industry_growth": null,
@@ -674,7 +674,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:40.624752+00:00",
+    "data_timestamp": "2026-12-08T07:53:09.959704+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -720,7 +720,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:41.185005+00:00",
+    "data_timestamp": "2026-12-08T07:53:10.267306+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -766,7 +766,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:41.817520+00:00",
+    "data_timestamp": "2026-12-08T07:53:10.584526+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -804,7 +804,7 @@
     "one_month_return": -0.06399723018841019,
     "three_month_return": -0.2213278632578055,
     "six_month_return": -0.23554851045177672,
-    "one_year_return": 0.22035546078825408,
+    "one_year_return": 0.22035532446595374,
     "insider_activity": 8.9999994e-05,
     "institutional_activity": 0.19955999,
     "industry_growth": null,
@@ -812,7 +812,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:42.389205+00:00",
+    "data_timestamp": "2026-12-08T07:53:10.895680+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -858,7 +858,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:42.880786+00:00",
+    "data_timestamp": "2026-12-08T07:53:11.209341+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -896,7 +896,7 @@
     "one_month_return": 0.03902273289456759,
     "three_month_return": -0.34358283905243625,
     "six_month_return": -0.49185303186804774,
-    "one_year_return": 0.48576875517480844,
+    "one_year_return": 0.4857688699724094,
     "insider_activity": 0.00495,
     "institutional_activity": 0.80867994,
     "industry_growth": null,
@@ -904,7 +904,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:43.420905+00:00",
+    "data_timestamp": "2026-12-08T07:53:11.570886+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -950,7 +950,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:43.927480+00:00",
+    "data_timestamp": "2026-12-08T07:53:11.853916+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -988,7 +988,7 @@
     "one_month_return": 0.017076114479607662,
     "three_month_return": -0.3616154892858613,
     "six_month_return": -0.16372035259531503,
-    "one_year_return": 1.4308086699752804,
+    "one_year_return": 1.430808130311794,
     "insider_activity": 0.077080004,
     "institutional_activity": 0.75763,
     "industry_growth": null,
@@ -996,7 +996,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:44.529116+00:00",
+    "data_timestamp": "2026-12-08T07:53:12.143989+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1042,7 +1042,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:45.145648+00:00",
+    "data_timestamp": "2026-12-08T07:53:12.498420+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1088,7 +1088,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:45.632711+00:00",
+    "data_timestamp": "2026-12-08T07:53:12.779641+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1134,7 +1134,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:46.125940+00:00",
+    "data_timestamp": "2026-12-08T07:53:13.084716+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1180,7 +1180,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:46.618726+00:00",
+    "data_timestamp": "2026-12-08T07:53:13.412511+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1226,7 +1226,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:47.128863+00:00",
+    "data_timestamp": "2026-12-08T07:53:13.706280+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1272,7 +1272,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:47.614448+00:00",
+    "data_timestamp": "2026-12-08T07:53:13.990576+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1318,7 +1318,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:48.118016+00:00",
+    "data_timestamp": "2026-12-08T07:53:14.266823+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
@@ -1364,7 +1364,7 @@
     "catalysts": [],
     "inflation_resilience": null,
     "risk_factors": [],
-    "data_timestamp": "2026-12-08T06:36:48.672115+00:00",
+    "data_timestamp": "2026-12-08T07:53:14.560715+00:00",
     "data_sources": [
       "Yahoo Finance via yfinance"
     ],
