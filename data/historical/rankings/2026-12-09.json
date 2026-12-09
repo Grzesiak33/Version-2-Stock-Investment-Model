@@ -65,8 +65,8 @@
     "score": 49.16,
     "classification": "REJECT",
     "price": 129.86000061035156,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.42168637120014085,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.4216864104982355,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -74,7 +74,7 @@
   {
     "ticker": "AMAT",
     "rank": 7,
-    "score": 49.04,
+    "score": 49.06,
     "classification": "REJECT",
     "price": 316.3800048828125,
     "experiment_start_price": 505.87603759765625,
@@ -86,7 +86,7 @@
   {
     "ticker": "CRDO",
     "rank": 8,
-    "score": 48.4,
+    "score": 48.32,
     "classification": "REJECT",
     "price": 90.8499984741211,
     "experiment_start_price": 259.8999938964844,
@@ -341,8 +341,8 @@
     "score": 30.91,
     "classification": "REJECT",
     "price": 284.54998779296875,
-    "experiment_start_price": 345.4113464355469,
-    "return_since_experiment_start": -0.17619965085291356,
+    "experiment_start_price": 345.41131591796875,
+    "return_since_experiment_start": -0.176199578068988,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
