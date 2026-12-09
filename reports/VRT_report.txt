@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-08T23:58:51.164464+00:00
+Data Timestamp: 2026-12-09T00:59:09.889437+00:00
 Missing Fields: None
