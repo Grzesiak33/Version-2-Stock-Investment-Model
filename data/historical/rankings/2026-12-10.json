@@ -14,7 +14,7 @@
   {
     "ticker": "TSM",
     "rank": 2,
-    "score": 52.32,
+    "score": 52.34,
     "classification": "RESEARCH",
     "price": 341.42999267578125,
     "experiment_start_price": 425.20928955078125,
@@ -62,7 +62,7 @@
   {
     "ticker": "NVDA",
     "rank": 6,
-    "score": 49.08,
+    "score": 49.09,
     "classification": "REJECT",
     "price": 132.82000732421875,
     "experiment_start_price": 224.5494384765625,
@@ -86,7 +86,7 @@
   {
     "ticker": "CRDO",
     "rank": 8,
-    "score": 48.25,
+    "score": 48.34,
     "classification": "REJECT",
     "price": 94.23999786376953,
     "experiment_start_price": 259.8999938964844,
@@ -144,25 +144,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "AMD",
+    "ticker": "AVGO",
     "rank": 13,
-    "score": 44.07,
+    "score": 44.2,
     "classification": "REJECT",
-    "price": 437.8500061035156,
-    "experiment_start_price": 514.3900146484375,
-    "return_since_experiment_start": -0.14879761730451457,
+    "price": 316.3699951171875,
+    "experiment_start_price": 392.2756652832031,
+    "return_since_experiment_start": -0.19350083852694655,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
   },
   {
-    "ticker": "AVGO",
+    "ticker": "AMD",
     "rank": 14,
-    "score": 43.86,
+    "score": 44.07,
     "classification": "REJECT",
-    "price": 316.3699951171875,
-    "experiment_start_price": 392.2756652832031,
-    "return_since_experiment_start": -0.19350083852694655,
+    "price": 437.8500061035156,
+    "experiment_start_price": 514.3900146484375,
+    "return_since_experiment_start": -0.14879761730451457,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -206,7 +206,7 @@
   {
     "ticker": "DELL",
     "rank": 18,
-    "score": 40.1,
+    "score": 40.14,
     "classification": "REJECT",
     "price": 354.010009765625,
     "experiment_start_price": 490.1310729980469,
@@ -278,7 +278,7 @@
   {
     "ticker": "ORCL",
     "rank": 24,
-    "score": 36.4,
+    "score": 36.37,
     "classification": "REJECT",
     "price": 99.3499984741211,
     "experiment_start_price": 149.96536254882812,
@@ -290,7 +290,7 @@
   {
     "ticker": "PATH",
     "rank": 25,
-    "score": 36.01,
+    "score": 35.92,
     "classification": "REJECT",
     "price": 9.789999961853027,
     "experiment_start_price": 16.010000228881836,
@@ -341,8 +341,8 @@
     "score": 30.79,
     "classification": "REJECT",
     "price": 282.5400085449219,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.18201866724012628,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.18201873950992709,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
