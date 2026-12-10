@@ -1,5 +1,5 @@
 MRVL
-Score: 39.28/100
+Score: 39.15/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 8.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 7.13/10
-Valuation: 2.47/10
+Valuation: 2.34/10
 Moat: 0.0/10
 Momentum: 3.16/10
 Insider/Institutional: 3.52/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-10T06:06:45.773707+00:00
+Data Timestamp: 2026-12-10T07:20:45.982960+00:00
 Missing Fields: None

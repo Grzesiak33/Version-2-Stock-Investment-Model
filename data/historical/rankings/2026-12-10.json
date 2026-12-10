@@ -120,8 +120,20 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "PANW",
+    "ticker": "META",
     "rank": 11,
+    "score": 45.89,
+    "classification": "REJECT",
+    "price": 651.1699829101562,
+    "experiment_start_price": 589.3848266601562,
+    "return_since_experiment_start": 0.10482990646385582,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "PANW",
+    "rank": 12,
     "score": 45.88,
     "classification": "REJECT",
     "price": 455.8699951171875,
@@ -129,18 +141,6 @@
     "return_since_experiment_start": 0.18632734314562405,
     "confidence": 100.0,
     "risk": "MEDIUM",
-    "model_version": "2.1.0"
-  },
-  {
-    "ticker": "META",
-    "rank": 12,
-    "score": 45.86,
-    "classification": "REJECT",
-    "price": 651.1699829101562,
-    "experiment_start_price": 589.3848266601562,
-    "return_since_experiment_start": 0.10482990646385582,
-    "confidence": 100.0,
-    "risk": "LOW",
     "model_version": "2.1.0"
   },
   {
@@ -206,7 +206,7 @@
   {
     "ticker": "DELL",
     "rank": 18,
-    "score": 40.13,
+    "score": 40.1,
     "classification": "REJECT",
     "price": 354.010009765625,
     "experiment_start_price": 490.1310729980469,
@@ -242,7 +242,7 @@
   {
     "ticker": "MRVL",
     "rank": 21,
-    "score": 39.28,
+    "score": 39.15,
     "classification": "REJECT",
     "price": 153.8800048828125,
     "experiment_start_price": 221.97149658203125,
