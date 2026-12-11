@@ -1,14 +1,14 @@
 DELL
-Score: 39.56/100
+Score: 47.35/100
 Classification: REJECT
 Risk Level: LOW
-Data Confidence: 94.1/100 (HIGH)
+Data Confidence: 100.0/100 (HIGH)
 
 Revenue Growth: 15.0/15
-Earnings/FCF: 6.87/15
+Earnings/FCF: 11.89/15
 Industry Growth: 0.0/15
-Balance Sheet: 1.32/10
-Valuation: 9.67/10
+Balance Sheet: 6.3/10
+Valuation: 7.46/10
 Moat: 0.0/10
 Momentum: 3.12/10
 Insider/Institutional: 3.58/5
@@ -17,18 +17,16 @@ Inflation Resilience: 0.0/5
 
 Major Strengths:
 - Revenue Growth
-- Valuation
 
 Major Weaknesses:
 - Industry Growth
-- Balance Sheet
 - Competitive Advantage
 - Momentum
 - Catalysts
 - Inflation Resilience
 
 Major Risks:
-- Negative free cash flow / unprofitable growth
+- No explicit risk flags in supplied data
 
 Key Catalysts:
 - Unavailable — requires qualitative research; not fabricated
@@ -41,5 +39,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-11T08:53:17.990290+00:00
-Missing Fields: price_to_fcf
+Data Timestamp: 2026-12-11T09:56:29.480530+00:00
+Missing Fields: None
