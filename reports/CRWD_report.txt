@@ -1,5 +1,5 @@
 CRWD
-Score: 40.69/100
+Score: 40.05/100
 Classification: REJECT
 Risk Level: MEDIUM
 Data Confidence: 94.1/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 12.49/15
 Earnings/FCF: 7.5/15
 Industry Growth: 0.0/15
 Balance Sheet: 9.33/10
-Valuation: 0.32/10
+Valuation: 0.34/10
 Moat: 0.0/10
-Momentum: 7.56/10
+Momentum: 6.9/10
 Insider/Institutional: 3.49/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-10T10:50:34.718731+00:00
+Data Timestamp: 2026-12-11T06:29:09.991664+00:00
 Missing Fields: eps_growth
