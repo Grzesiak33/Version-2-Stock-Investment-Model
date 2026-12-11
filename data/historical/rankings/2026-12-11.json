@@ -41,8 +41,8 @@
     "score": 49.32,
     "classification": "REJECT",
     "price": 125.56999969482422,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.4407912994717612,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.44079133747162036,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -86,7 +86,7 @@
   {
     "ticker": "AMAT",
     "rank": 8,
-    "score": 48.3,
+    "score": 48.21,
     "classification": "REJECT",
     "price": 296.8999938964844,
     "experiment_start_price": 505.87603759765625,
@@ -122,7 +122,7 @@
   {
     "ticker": "META",
     "rank": 11,
-    "score": 45.95,
+    "score": 45.98,
     "classification": "REJECT",
     "price": 649.3400268554688,
     "experiment_start_price": 589.3848266601562,
@@ -206,7 +206,7 @@
   {
     "ticker": "DELL",
     "rank": 18,
-    "score": 39.59,
+    "score": 39.56,
     "classification": "REJECT",
     "price": 329.989990234375,
     "experiment_start_price": 490.1310729980469,
@@ -216,25 +216,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "MRVL",
-    "rank": 19,
-    "score": 39.47,
-    "classification": "REJECT",
-    "price": 145.1699981689453,
-    "experiment_start_price": 221.97149658203125,
-    "return_since_experiment_start": -0.3459971194306174,
-    "confidence": 100.0,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "MSFT",
-    "rank": 20,
+    "rank": 19,
     "score": 39.33,
     "classification": "REJECT",
     "price": 441.6000061035156,
     "experiment_start_price": 493.51580810546875,
     "return_since_experiment_start": -0.10519582382021342,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "MRVL",
+    "rank": 20,
+    "score": 39.16,
+    "classification": "REJECT",
+    "price": 145.1699981689453,
+    "experiment_start_price": 221.97149658203125,
+    "return_since_experiment_start": -0.3459971194306174,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -341,8 +341,8 @@
     "score": 30.63,
     "classification": "REJECT",
     "price": 271.9800109863281,
-    "experiment_start_price": 345.4113464355469,
-    "return_since_experiment_start": -0.2125909765472076,
+    "experiment_start_price": 345.41131591796875,
+    "return_since_experiment_start": -0.21259090697850713,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
