@@ -38,11 +38,11 @@
   {
     "ticker": "NVDA",
     "rank": 4,
-    "score": 49.29,
+    "score": 49.32,
     "classification": "REJECT",
     "price": 125.56999969482422,
-    "experiment_start_price": 224.54945373535156,
-    "return_since_experiment_start": -0.44079133747162036,
+    "experiment_start_price": 224.5494384765625,
+    "return_since_experiment_start": -0.4407912994717612,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -74,7 +74,7 @@
   {
     "ticker": "CRDO",
     "rank": 7,
-    "score": 48.6,
+    "score": 48.68,
     "classification": "REJECT",
     "price": 86.77999877929688,
     "experiment_start_price": 259.8999938964844,

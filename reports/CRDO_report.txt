@@ -1,5 +1,5 @@
 CRDO
-Score: 48.6/100
+Score: 48.68/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 9.86/10
-Valuation: 5.15/10
+Valuation: 5.23/10
 Moat: 0.0/10
 Momentum: 0.0/10
 Insider/Institutional: 3.59/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-11T06:29:09.334189+00:00
+Data Timestamp: 2026-12-11T07:18:21.444369+00:00
 Missing Fields: None
