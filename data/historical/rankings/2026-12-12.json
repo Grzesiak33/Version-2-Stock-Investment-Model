@@ -53,8 +53,8 @@
     "score": 49.24,
     "classification": "REJECT",
     "price": 127.52999877929688,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.43206271347408465,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.43206275206707656,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -110,7 +110,7 @@
   {
     "ticker": "DELL",
     "rank": 10,
-    "score": 47.47,
+    "score": 47.45,
     "classification": "REJECT",
     "price": 300.79998779296875,
     "experiment_start_price": 490.1310729980469,
@@ -134,7 +134,7 @@
   {
     "ticker": "META",
     "rank": 12,
-    "score": 46.86,
+    "score": 46.89,
     "classification": "REJECT",
     "price": 687.3400268554688,
     "experiment_start_price": 589.3848266601562,
@@ -158,7 +158,7 @@
   {
     "ticker": "AVGO",
     "rank": 14,
-    "score": 44.75,
+    "score": 45.18,
     "classification": "REJECT",
     "price": 350.79998779296875,
     "experiment_start_price": 392.2756652832031,
@@ -230,7 +230,7 @@
   {
     "ticker": "MRVL",
     "rank": 20,
-    "score": 39.01,
+    "score": 38.78,
     "classification": "REJECT",
     "price": 148.86000061035156,
     "experiment_start_price": 221.97149658203125,
