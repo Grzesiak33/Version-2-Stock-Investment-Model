@@ -14,7 +14,7 @@
   {
     "ticker": "TSM",
     "rank": 2,
-    "score": 52.03,
+    "score": 52.05,
     "classification": "RESEARCH",
     "price": 330.9700012207031,
     "experiment_start_price": 423.8891906738281,
@@ -53,8 +53,8 @@
     "score": 49.24,
     "classification": "REJECT",
     "price": 127.52999877929688,
-    "experiment_start_price": 224.54945373535156,
-    "return_since_experiment_start": -0.43206275206707656,
+    "experiment_start_price": 224.5494384765625,
+    "return_since_experiment_start": -0.43206271347408465,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -341,8 +341,8 @@
     "score": 30.6,
     "classification": "REJECT",
     "price": 268.8500061035156,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.22165258138976418,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.22165265015785307,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
