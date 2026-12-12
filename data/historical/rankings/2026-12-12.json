@@ -53,8 +53,8 @@
     "score": 49.24,
     "classification": "REJECT",
     "price": 127.52999877929688,
-    "experiment_start_price": 224.54945373535156,
-    "return_since_experiment_start": -0.43206275206707656,
+    "experiment_start_price": 224.5494384765625,
+    "return_since_experiment_start": -0.43206271347408465,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
