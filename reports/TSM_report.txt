@@ -1,5 +1,5 @@
 TSM
-Score: 51.9/100
+Score: 52.03/100
 Classification: RESEARCH
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 8.95/10
-Valuation: 9.31/10
+Valuation: 9.26/10
 Moat: 0.0/10
-Momentum: 0.95/10
+Momentum: 1.13/10
 Insider/Institutional: 2.69/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -42,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-11T11:47:49.871066+00:00
+Data Timestamp: 2026-12-12T06:26:41.861088+00:00
 Missing Fields: None
