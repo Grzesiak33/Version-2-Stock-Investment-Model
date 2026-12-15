@@ -1,14 +1,14 @@
 ORCL
-Score: 36.39/100
+Score: 33.3/100
 Classification: REJECT
 Risk Level: HIGH
 Data Confidence: 94.1/100 (HIGH)
 
-Revenue Growth: 12.97/15
-Earnings/FCF: 10.0/15
+Revenue Growth: 15.0/15
+Earnings/FCF: 5.0/15
 Industry Growth: 0.0/15
-Balance Sheet: 0.9/10
-Valuation: 8.99/10
+Balance Sheet: 0.84/10
+Valuation: 8.93/10
 Moat: 0.0/10
 Momentum: 0.0/10
 Insider/Institutional: 3.53/5
@@ -20,6 +20,7 @@ Major Strengths:
 - Valuation
 
 Major Weaknesses:
+- Earnings Fcf
 - Industry Growth
 - Balance Sheet
 - Competitive Advantage
@@ -42,5 +43,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-12T11:59:29.030469+00:00
+Data Timestamp: 2026-12-15T10:41:28.268933+00:00
 Missing Fields: price_to_fcf
