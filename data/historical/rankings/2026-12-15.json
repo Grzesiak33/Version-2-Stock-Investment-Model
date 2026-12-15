@@ -74,7 +74,7 @@
   {
     "ticker": "AMAT",
     "rank": 7,
-    "score": 48.49,
+    "score": 48.44,
     "classification": "REJECT",
     "price": 297.2699890136719,
     "experiment_start_price": 505.87603759765625,
@@ -122,7 +122,7 @@
   {
     "ticker": "DELL",
     "rank": 11,
-    "score": 47.57,
+    "score": 47.55,
     "classification": "REJECT",
     "price": 298.6099853515625,
     "experiment_start_price": 490.1310729980469,
@@ -206,7 +206,7 @@
   {
     "ticker": "MRVL",
     "rank": 18,
-    "score": 39.35,
+    "score": 39.09,
     "classification": "REJECT",
     "price": 147.50999450683594,
     "experiment_start_price": 221.97149658203125,
@@ -341,8 +341,8 @@
     "score": 30.6,
     "classification": "REJECT",
     "price": 266.5899963378906,
-    "experiment_start_price": 345.4113464355469,
-    "return_since_experiment_start": -0.2281956018846768,
+    "experiment_start_price": 345.41131591796875,
+    "return_since_experiment_start": -0.22819553369466705,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
