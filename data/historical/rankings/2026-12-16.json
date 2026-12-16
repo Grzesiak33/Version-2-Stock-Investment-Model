@@ -77,8 +77,8 @@
     "score": 48.58,
     "classification": "REJECT",
     "price": 123.27999877929688,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.45098950317720654,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.45098954048406803,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -108,20 +108,8 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "DELL",
-    "rank": 10,
-    "score": 47.95,
-    "classification": "REJECT",
-    "price": 322.70001220703125,
-    "experiment_start_price": 490.1310729980469,
-    "return_since_experiment_start": -0.3416046645785358,
-    "confidence": 100.0,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "ASML",
-    "rank": 11,
+    "rank": 10,
     "score": 47.93,
     "classification": "REJECT",
     "price": 1329.4599609375,
@@ -132,9 +120,21 @@
     "model_version": "2.1.0"
   },
   {
+    "ticker": "DELL",
+    "rank": 11,
+    "score": 47.93,
+    "classification": "REJECT",
+    "price": 322.70001220703125,
+    "experiment_start_price": 490.1310729980469,
+    "return_since_experiment_start": -0.3416046645785358,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
     "ticker": "AVGO",
     "rank": 12,
-    "score": 46.72,
+    "score": 46.74,
     "classification": "REJECT",
     "price": 360.67999267578125,
     "experiment_start_price": 392.2756652832031,
@@ -218,7 +218,7 @@
   {
     "ticker": "MRVL",
     "rank": 19,
-    "score": 39.48,
+    "score": 39.44,
     "classification": "REJECT",
     "price": 159.14999389648438,
     "experiment_start_price": 221.97149658203125,
@@ -302,7 +302,7 @@
   {
     "ticker": "ACMR",
     "rank": 26,
-    "score": 34.61,
+    "score": 34.62,
     "classification": "REJECT",
     "price": 38.470001220703125,
     "experiment_start_price": 80.41999816894531,
@@ -341,8 +341,8 @@
     "score": 30.8,
     "classification": "REJECT",
     "price": 266.0,
-    "experiment_start_price": 345.4113464355469,
-    "return_since_experiment_start": -0.229903699617942,
+    "experiment_start_price": 345.41131591796875,
+    "return_since_experiment_start": -0.22990363157884508,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -350,7 +350,7 @@
   {
     "ticker": "AMZN",
     "rank": 30,
-    "score": 25.52,
+    "score": 25.55,
     "classification": "REJECT",
     "price": 250.2899932861328,
     "experiment_start_price": 262.6499938964844,
