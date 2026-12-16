@@ -14,7 +14,7 @@
   {
     "ticker": "TSM",
     "rank": 2,
-    "score": 52.2,
+    "score": 52.18,
     "classification": "RESEARCH",
     "price": null,
     "experiment_start_price": 423.8891906738281,
@@ -62,7 +62,7 @@
   {
     "ticker": "NVDA",
     "rank": 6,
-    "score": 48.77,
+    "score": 48.74,
     "classification": "REJECT",
     "price": null,
     "experiment_start_price": 224.5494384765625,
@@ -278,7 +278,7 @@
   {
     "ticker": "PATH",
     "rank": 24,
-    "score": 36.09,
+    "score": 36.07,
     "classification": "REJECT",
     "price": null,
     "experiment_start_price": 16.010000228881836,
@@ -312,8 +312,20 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "NOW",
+    "ticker": "ORCL",
     "rank": 27,
+    "score": 33.2,
+    "classification": "REJECT",
+    "price": null,
+    "experiment_start_price": 149.96536254882812,
+    "return_since_experiment_start": null,
+    "confidence": 94.1,
+    "risk": "HIGH",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "NOW",
+    "rank": 28,
     "score": 33.14,
     "classification": "REJECT",
     "price": null,
@@ -321,18 +333,6 @@
     "return_since_experiment_start": null,
     "confidence": 100.0,
     "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
-    "ticker": "ORCL",
-    "rank": 28,
-    "score": 33.06,
-    "classification": "REJECT",
-    "price": null,
-    "experiment_start_price": 149.96536254882812,
-    "return_since_experiment_start": null,
-    "confidence": 94.1,
-    "risk": "HIGH",
     "model_version": "2.1.0"
   },
   {
