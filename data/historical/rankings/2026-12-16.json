@@ -122,7 +122,7 @@
   {
     "ticker": "DELL",
     "rank": 11,
-    "score": 47.57,
+    "score": 47.55,
     "classification": "REJECT",
     "price": null,
     "experiment_start_price": 490.1310729980469,
@@ -206,7 +206,7 @@
   {
     "ticker": "MRVL",
     "rank": 18,
-    "score": 39.27,
+    "score": 39.04,
     "classification": "REJECT",
     "price": null,
     "experiment_start_price": 221.97149658203125,
@@ -341,7 +341,7 @@
     "score": 30.68,
     "classification": "REJECT",
     "price": null,
-    "experiment_start_price": 345.4113464355469,
+    "experiment_start_price": 345.41131591796875,
     "return_since_experiment_start": null,
     "confidence": 94.1,
     "risk": "LOW",
@@ -350,7 +350,7 @@
   {
     "ticker": "AMZN",
     "rank": 30,
-    "score": 25.19,
+    "score": 25.22,
     "classification": "REJECT",
     "price": null,
     "experiment_start_price": 262.6499938964844,
