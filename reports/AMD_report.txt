@@ -1,5 +1,5 @@
 AMD
-Score: 44.64/100
+Score: 44.63/100
 Classification: REJECT
 Risk Level: MEDIUM
 Data Confidence: 100.0/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 8.16/10
 Valuation: 1.23/10
 Moat: 0.0/10
-Momentum: 3.83/10
+Momentum: 3.82/10
 Insider/Institutional: 3.45/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -43,5 +43,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-17T18:16:21.095221+00:00
+Data Timestamp: 2026-12-17T19:19:40.901903+00:00
 Missing Fields: None
