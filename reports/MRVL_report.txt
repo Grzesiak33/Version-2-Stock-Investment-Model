@@ -1,7 +1,7 @@
 MRVL
 Score: 39.42/100
 Classification: REJECT
-Risk Level: LOW
+Risk Level: MEDIUM
 Data Confidence: 100.0/100 (HIGH)
 
 Revenue Growth: 15.0/15
@@ -26,6 +26,7 @@ Major Weaknesses:
 - Inflation Resilience
 
 Major Risks:
+- Very high earnings multiple
 - High market sensitivity / beta
 
 Key Catalysts:
@@ -39,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-17T21:47:04.538402+00:00
+Data Timestamp: 2026-12-17T23:17:20.513644+00:00
 Missing Fields: None
