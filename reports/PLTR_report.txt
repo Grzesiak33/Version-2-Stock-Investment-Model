@@ -1,6 +1,6 @@
 PLTR
-Score: 49.36/100
-Classification: REJECT
+Score: 50.47/100
+Classification: RESEARCH
 Risk Level: MEDIUM
 Data Confidence: 100.0/100 (HIGH)
 
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 9.9/10
-Valuation: 0.79/10
+Valuation: 0.75/10
 Moat: 0.0/10
-Momentum: 5.29/10
+Momentum: 6.44/10
 Insider/Institutional: 3.38/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -42,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-17T02:50:24.306732+00:00
+Data Timestamp: 2026-12-17T18:16:20.494424+00:00
 Missing Fields: None
