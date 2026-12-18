@@ -74,7 +74,7 @@
   {
     "ticker": "VRT",
     "rank": 7,
-    "score": 48.83,
+    "score": 48.86,
     "classification": "REJECT",
     "price": 191.80999755859375,
     "experiment_start_price": 293.6103210449219,
@@ -96,25 +96,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "DELL",
-    "rank": 9,
-    "score": 48.33,
-    "classification": "REJECT",
-    "price": 354.25,
-    "experiment_start_price": 490.1310729980469,
-    "return_since_experiment_start": -0.2772341532375939,
-    "confidence": 100.0,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "NVDA",
-    "rank": 10,
+    "rank": 9,
     "score": 48.32,
     "classification": "REJECT",
     "price": 141.22000122070312,
     "experiment_start_price": 224.5494384765625,
     "return_since_experiment_start": -0.37109617294615027,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "DELL",
+    "rank": 10,
+    "score": 48.26,
+    "classification": "REJECT",
+    "price": 354.25,
+    "experiment_start_price": 490.1310729980469,
+    "return_since_experiment_start": -0.2772341532375939,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -248,7 +248,7 @@
     "experiment_start_price": 221.97149658203125,
     "return_since_experiment_start": -0.2107094845689086,
     "confidence": 100.0,
-    "risk": "LOW",
+    "risk": "MEDIUM",
     "model_version": "2.1.0"
   },
   {
@@ -302,7 +302,7 @@
   {
     "ticker": "ACMR",
     "rank": 26,
-    "score": 35.07,
+    "score": 35.09,
     "classification": "REJECT",
     "price": 41.529998779296875,
     "experiment_start_price": 80.41999816894531,
