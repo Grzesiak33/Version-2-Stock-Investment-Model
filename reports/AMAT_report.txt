@@ -1,5 +1,5 @@
 AMAT
-Score: 49.21/100
+Score: 49.26/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 7.81/10
-Valuation: 5.47/10
+Valuation: 5.44/10
 Moat: 0.0/10
-Momentum: 2.35/10
+Momentum: 2.43/10
 Insider/Institutional: 3.58/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-18T20:19:54.031700+00:00
+Data Timestamp: 2026-12-18T21:35:54.883049+00:00
 Missing Fields: None

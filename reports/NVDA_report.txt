@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 15.0/15
 Industry Growth: 0.0/15
 Balance Sheet: 8.32/10
-Valuation: 6.2/10
+Valuation: 6.15/10
 Moat: 0.0/10
-Momentum: 0.35/10
+Momentum: 0.4/10
 Insider/Institutional: 3.45/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-18T20:19:52.191403+00:00
+Data Timestamp: 2026-12-18T21:35:53.853649+00:00
 Missing Fields: None
