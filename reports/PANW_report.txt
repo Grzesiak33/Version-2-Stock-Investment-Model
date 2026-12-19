@@ -1,5 +1,5 @@
 PANW
-Score: 45.85/100
+Score: 45.4/100
 Classification: REJECT
 Risk Level: MEDIUM
 Data Confidence: 100.0/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 7.65/10
 Valuation: 0.61/10
 Moat: 0.0/10
-Momentum: 9.73/10
+Momentum: 9.28/10
 Insider/Institutional: 3.56/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-18T23:15:34.213051+00:00
+Data Timestamp: 2026-12-19T01:42:27.021275+00:00
 Missing Fields: None

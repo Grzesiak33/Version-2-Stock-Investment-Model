@@ -1,5 +1,5 @@
 MDB
-Score: 36.7/100
+Score: 36.8/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 94.1/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 9.9/10
 Valuation: 4.07/10
 Moat: 0.0/10
-Momentum: 0.14/10
+Momentum: 0.24/10
 Insider/Institutional: 3.72/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -39,5 +39,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-18T23:15:39.748415+00:00
+Data Timestamp: 2026-12-19T01:42:31.134955+00:00
 Missing Fields: eps_growth
