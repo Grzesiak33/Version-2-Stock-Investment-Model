@@ -1,5 +1,5 @@
 DDOG
-Score: 43.49/100
+Score: 43.92/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 10.39/15
 Industry Growth: 0.0/15
 Balance Sheet: 9.0/10
-Valuation: 1.03/10
+Valuation: 1.02/10
 Moat: 0.0/10
-Momentum: 4.42/10
+Momentum: 4.86/10
 Insider/Institutional: 3.65/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-19T01:42:30.487995+00:00
+Data Timestamp: 2026-12-21T21:35:15.361241+00:00
 Missing Fields: None
