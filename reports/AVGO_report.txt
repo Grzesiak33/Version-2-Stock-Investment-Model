@@ -1,28 +1,30 @@
 AVGO
-Score: 47.47/100
+Score: 5.59/100
 Classification: REJECT
 Risk Level: LOW
-Data Confidence: 100.0/100 (HIGH)
+Data Confidence: 23.5/100 (VERY LOW)
 
-Revenue Growth: 15.0/15
-Earnings/FCF: 15.0/15
+Revenue Growth: 0.0/15
+Earnings/FCF: 0/15
 Industry Growth: 0.0/15
-Balance Sheet: 6.68/10
-Valuation: 2.96/10
+Balance Sheet: 0/10
+Valuation: 0/10
 Moat: 0.0/10
-Momentum: 4.31/10
-Insider/Institutional: 3.52/5
+Momentum: 5.59/10
+Insider/Institutional: 0.0/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
 
 Major Strengths:
-- Revenue Growth
-- Earnings Fcf
 
 Major Weaknesses:
+- Revenue Growth
+- Earnings Fcf
 - Industry Growth
+- Balance Sheet
 - Valuation
 - Competitive Advantage
+- Insider Institutional
 - Catalysts
 - Inflation Resilience
 
@@ -40,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-22T01:56:30.245303+00:00
-Missing Fields: None
+Data Timestamp: 2026-12-22T03:31:35.712394+00:00
+Missing Fields: revenue, revenue_growth, eps, eps_growth, free_cash_flow, cash, debt, gross_margin, operating_margin, pe_ratio, price_to_sales, price_to_fcf, institutional_activity
