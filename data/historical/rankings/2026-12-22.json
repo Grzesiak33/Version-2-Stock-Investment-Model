@@ -86,7 +86,7 @@
   {
     "ticker": "VRT",
     "rank": 8,
-    "score": 48.93,
+    "score": 48.9,
     "classification": "REJECT",
     "price": 181.7100067138672,
     "experiment_start_price": 293.6103210449219,
@@ -100,9 +100,9 @@
     "rank": 9,
     "score": 48.81,
     "classification": "REJECT",
-    "price": 348.55999755859375,
+    "price": 348.7200012207031,
     "experiment_start_price": 490.1310729980469,
-    "return_since_experiment_start": -0.2888432977192965,
+    "return_since_experiment_start": -0.28851684695760405,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -196,9 +196,9 @@
     "rank": 17,
     "score": 42.89,
     "classification": "REJECT",
-    "price": 388.2200012207031,
+    "price": 388.5899963378906,
     "experiment_start_price": 315.7799987792969,
-    "return_since_experiment_start": 0.22940022395793225,
+    "return_since_experiment_start": 0.23057191031747926,
     "confidence": 88.2,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -302,7 +302,7 @@
   {
     "ticker": "ACMR",
     "rank": 26,
-    "score": 34.35,
+    "score": 34.33,
     "classification": "REJECT",
     "price": 36.7400016784668,
     "experiment_start_price": 80.41999816894531,

@@ -1,5 +1,5 @@
 VRT
-Score: 48.93/100
+Score: 48.9/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,7 +8,7 @@ Revenue Growth: 15.0/15
 Earnings/FCF: 13.52/15
 Industry Growth: 0.0/15
 Balance Sheet: 7.63/10
-Valuation: 7.01/10
+Valuation: 6.98/10
 Moat: 0.0/10
 Momentum: 2.22/10
 Insider/Institutional: 3.55/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-22T21:15:18.831402+00:00
+Data Timestamp: 2026-12-22T22:44:33.553159+00:00
 Missing Fields: None
