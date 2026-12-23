@@ -86,7 +86,7 @@
   {
     "ticker": "VRT",
     "rank": 8,
-    "score": 48.36,
+    "score": 48.53,
     "classification": "REJECT",
     "price": 186.97000122070312,
     "experiment_start_price": 293.6103210449219,
@@ -134,7 +134,7 @@
   {
     "ticker": "DELL",
     "rank": 12,
-    "score": 47.85,
+    "score": 47.88,
     "classification": "REJECT",
     "price": 360.7699890136719,
     "experiment_start_price": 490.1310729980469,
@@ -302,7 +302,7 @@
   {
     "ticker": "ACMR",
     "rank": 26,
-    "score": 34.11,
+    "score": 34.13,
     "classification": "REJECT",
     "price": 37.18000030517578,
     "experiment_start_price": 80.41999816894531,
@@ -338,11 +338,11 @@
   {
     "ticker": "GOOGL",
     "rank": 29,
-    "score": 31.03,
+    "score": 31.04,
     "classification": "REJECT",
     "price": 289.4200134277344,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.16210037109360853,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.16210044512321886,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
