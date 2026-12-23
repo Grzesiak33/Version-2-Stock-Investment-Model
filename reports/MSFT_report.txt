@@ -1,5 +1,5 @@
 MSFT
-Score: 40.29/100
+Score: 40.31/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -8,9 +8,9 @@ Revenue Growth: 8.92/15
 Earnings/FCF: 14.7/15
 Industry Growth: 0.0/15
 Balance Sheet: 6.63/10
-Valuation: 3.58/10
+Valuation: 3.57/10
 Moat: 0.0/10
-Momentum: 3.0/10
+Momentum: 3.03/10
 Insider/Institutional: 3.46/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-23T19:31:03.061266+00:00
+Data Timestamp: 2026-12-23T20:12:17.745441+00:00
 Missing Fields: None
