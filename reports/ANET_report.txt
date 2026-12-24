@@ -1,5 +1,5 @@
 ANET
-Score: 53.18/100
+Score: 53.22/100
 Classification: RESEARCH
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 10.0/10
 Valuation: 1.19/10
 Moat: 0.0/10
-Momentum: 8.36/10
+Momentum: 8.4/10
 Insider/Institutional: 3.63/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -42,5 +42,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-23T23:55:24.757183+00:00
+Data Timestamp: 2026-12-24T02:56:10.101977+00:00
 Missing Fields: None
