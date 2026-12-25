@@ -98,7 +98,7 @@
   {
     "ticker": "AMAT",
     "rank": 9,
-    "score": 48.77,
+    "score": 48.78,
     "classification": "REJECT",
     "price": 297.5199890136719,
     "experiment_start_price": 505.87603759765625,
@@ -122,7 +122,7 @@
   {
     "ticker": "ASML",
     "rank": 11,
-    "score": 48.2,
+    "score": 48.22,
     "classification": "REJECT",
     "price": 1344.5400390625,
     "experiment_start_price": 1841.650390625,
@@ -137,8 +137,8 @@
     "score": 48.18,
     "classification": "REJECT",
     "price": 141.8300018310547,
-    "experiment_start_price": 224.54945373535156,
-    "return_since_experiment_start": -0.3683796621557939,
+    "experiment_start_price": 224.5494384765625,
+    "return_since_experiment_start": -0.36837961923535034,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -254,7 +254,7 @@
   {
     "ticker": "SMCI",
     "rank": 22,
-    "score": 39.11,
+    "score": 39.1,
     "classification": "REJECT",
     "price": 27.68000030517578,
     "experiment_start_price": 39.84000015258789,
@@ -338,11 +338,11 @@
   {
     "ticker": "GOOGL",
     "rank": 29,
-    "score": 31.14,
+    "score": 31.13,
     "classification": "REJECT",
     "price": 292.9100036621094,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.15199650340444504,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.1519965783267463,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
