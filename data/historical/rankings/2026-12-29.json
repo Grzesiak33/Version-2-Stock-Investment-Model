@@ -62,7 +62,7 @@
   {
     "ticker": "AMAT",
     "rank": 6,
-    "score": 48.74,
+    "score": 48.77,
     "classification": "REJECT",
     "price": 298.0400085449219,
     "experiment_start_price": 505.87603759765625,
@@ -72,25 +72,25 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "VRT",
-    "rank": 7,
-    "score": 48.65,
-    "classification": "REJECT",
-    "price": 183.4499969482422,
-    "experiment_start_price": 293.6103210449219,
-    "return_since_experiment_start": -0.3751922742519169,
-    "confidence": 100.0,
-    "risk": "LOW",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "AVGO",
-    "rank": 8,
+    "rank": 7,
     "score": 48.62,
     "classification": "REJECT",
     "price": 397.9800109863281,
     "experiment_start_price": 391.55340576171875,
     "return_since_experiment_start": 0.016413100052359963,
+    "confidence": 100.0,
+    "risk": "LOW",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "VRT",
+    "rank": 8,
+    "score": 48.49,
+    "classification": "REJECT",
+    "price": 183.4499969482422,
+    "experiment_start_price": 293.6103210449219,
+    "return_since_experiment_start": -0.3751922742519169,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -125,8 +125,8 @@
     "score": 48.34,
     "classification": "REJECT",
     "price": 140.11000061035156,
-    "experiment_start_price": 224.5494384765625,
-    "return_since_experiment_start": -0.3760394077984941,
+    "experiment_start_price": 224.54945373535156,
+    "return_since_experiment_start": -0.37603945019843266,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -302,7 +302,7 @@
   {
     "ticker": "ACMR",
     "rank": 26,
-    "score": 34.07,
+    "score": 34.06,
     "classification": "REJECT",
     "price": 36.130001068115234,
     "experiment_start_price": 80.41999816894531,
@@ -341,8 +341,8 @@
     "score": 31.08,
     "classification": "REJECT",
     "price": 285.54998779296875,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.17330447893958512,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.17330455197929684,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
