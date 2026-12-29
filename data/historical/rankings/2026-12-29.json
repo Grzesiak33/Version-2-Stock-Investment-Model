@@ -5,8 +5,8 @@
     "score": 56.09,
     "classification": "RESEARCH",
     "price": 746.260009765625,
-    "experiment_start_price": 971.3153686523438,
-    "return_since_experiment_start": -0.23170163486548445,
+    "experiment_start_price": 971.3154296875,
+    "return_since_experiment_start": -0.23170168314353023,
     "confidence": 100.0,
     "risk": "LOW",
     "model_version": "2.1.0"
@@ -86,7 +86,7 @@
   {
     "ticker": "VRT",
     "rank": 8,
-    "score": 48.7,
+    "score": 48.54,
     "classification": "REJECT",
     "price": 187.5800018310547,
     "experiment_start_price": 293.6103210449219,
@@ -290,7 +290,7 @@
   {
     "ticker": "PATH",
     "rank": 25,
-    "score": 36.06,
+    "score": 36.08,
     "classification": "REJECT",
     "price": 9.149999618530273,
     "experiment_start_price": 16.010000228881836,
@@ -300,27 +300,27 @@
     "model_version": "2.1.0"
   },
   {
-    "ticker": "ACMR",
-    "rank": 26,
-    "score": 34.08,
-    "classification": "REJECT",
-    "price": 37.20000076293945,
-    "experiment_start_price": 80.41999816894531,
-    "return_since_experiment_start": -0.5374284803539766,
-    "confidence": 94.1,
-    "risk": "MEDIUM",
-    "model_version": "2.1.0"
-  },
-  {
     "ticker": "ORCL",
-    "rank": 27,
-    "score": 34.07,
+    "rank": 26,
+    "score": 34.11,
     "classification": "REJECT",
     "price": 117.70999908447266,
     "experiment_start_price": 149.96536254882812,
     "return_since_experiment_start": -0.21508542316798818,
     "confidence": 94.1,
     "risk": "HIGH",
+    "model_version": "2.1.0"
+  },
+  {
+    "ticker": "ACMR",
+    "rank": 27,
+    "score": 34.07,
+    "classification": "REJECT",
+    "price": 37.20000076293945,
+    "experiment_start_price": 80.41999816894531,
+    "return_since_experiment_start": -0.5374284803539766,
+    "confidence": 94.1,
+    "risk": "MEDIUM",
     "model_version": "2.1.0"
   },
   {
@@ -341,8 +341,8 @@
     "score": 31.13,
     "classification": "REJECT",
     "price": 290.1600036621094,
-    "experiment_start_price": 345.41131591796875,
-    "return_since_experiment_start": -0.15995802601030285,
+    "experiment_start_price": 345.4113464355469,
+    "return_since_experiment_start": -0.15995810022919243,
     "confidence": 94.1,
     "risk": "LOW",
     "model_version": "2.1.0"
