@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-30T23:16:32.563804+00:00
+Data Timestamp: 2026-12-31T00:46:53.351838+00:00
 Missing Fields: eps_growth
