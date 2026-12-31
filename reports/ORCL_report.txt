@@ -1,5 +1,5 @@
 ORCL
-Score: 33.67/100
+Score: 33.68/100
 Classification: REJECT
 Risk Level: HIGH
 Data Confidence: 94.1/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 0.78/10
 Valuation: 8.62/10
 Moat: 0.0/10
-Momentum: 0.75/10
+Momentum: 0.76/10
 Insider/Institutional: 3.52/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -43,5 +43,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-31T20:28:08.545172+00:00
+Data Timestamp: 2026-12-31T21:03:18.854389+00:00
 Missing Fields: price_to_fcf

@@ -1,5 +1,5 @@
 DDOG
-Score: 42.67/100
+Score: 42.66/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 9.0/10
 Valuation: 1.04/10
 Moat: 0.0/10
-Momentum: 3.58/10
+Momentum: 3.57/10
 Insider/Institutional: 3.66/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -41,5 +41,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-31T20:28:12.152557+00:00
+Data Timestamp: 2026-12-31T21:03:22.497909+00:00
 Missing Fields: None
