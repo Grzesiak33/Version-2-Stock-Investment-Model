@@ -1,5 +1,5 @@
 VRT
-Score: 48.02/100
+Score: 48.5/100
 Classification: REJECT
 Risk Level: LOW
 Data Confidence: 100.0/100 (HIGH)
@@ -10,7 +10,7 @@ Industry Growth: 0.0/15
 Balance Sheet: 7.63/10
 Valuation: 7.15/10
 Moat: 0.0/10
-Momentum: 1.17/10
+Momentum: 1.65/10
 Insider/Institutional: 3.55/5
 Catalysts: 0.0/5
 Inflation Resilience: 0.0/5
@@ -40,5 +40,5 @@ Unavailable — requires research.
 
 Model Version: 2.1.0
 Data Sources: Yahoo Finance via yfinance
-Data Timestamp: 2026-12-31T23:09:38.743854+00:00
+Data Timestamp: 2027-01-01T01:03:54.813755+00:00
 Missing Fields: None
